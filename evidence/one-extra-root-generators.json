@@ -1,0 +1,108 @@
+{
+  "scope": "One-extra-level root certificates generate the two-part; no root engine or stronger complete factoring bound.",
+  "product_controls": {
+    "groups": 12,
+    "all_root_choice_runs": 9562,
+    "outputs_not_exact_projections": 17252,
+    "generator_lists_missing_odd_components": 5,
+    "groups_with_exponent_bound_below_order_bound": 10
+  },
+  "guards": {
+    "invalid_certificates_rejected": 4,
+    "equal_depth_C3": {
+      "level": 2,
+      "generator": 1,
+      "root": 1,
+      "output_of_new_formula": 2,
+      "output_order": 3
+    },
+    "equal_depth_C2": {
+      "level": 1,
+      "generator": 1,
+      "root": 1,
+      "output_of_natural_correction": 0
+    },
+    "missing_generator_promise_C4_output": [
+      0
+    ],
+    "charged_depth": [
+      {
+        "level": 4,
+        "multiplications": 11
+      },
+      {
+        "level": 64,
+        "multiplications": 131
+      },
+      {
+        "level": 2048,
+        "multiplications": 4099
+      }
+    ]
+  },
+  "class_controls": [
+    {
+      "N": 15,
+      "classes_enumerated_only_in_checker": 2,
+      "level": 6,
+      "root_depth": 7,
+      "factor": 3
+    },
+    {
+      "N": 21,
+      "classes_enumerated_only_in_checker": 4,
+      "level": 7,
+      "root_depth": 8,
+      "factor": 3
+    },
+    {
+      "N": 35,
+      "classes_enumerated_only_in_checker": 6,
+      "level": 8,
+      "root_depth": 9,
+      "factor": 5
+    },
+    {
+      "N": 45,
+      "classes_enumerated_only_in_checker": 4,
+      "level": 8,
+      "root_depth": 9,
+      "factor": 5
+    },
+    {
+      "N": 65,
+      "classes_enumerated_only_in_checker": 8,
+      "level": 9,
+      "root_depth": 10,
+      "factor": 5
+    },
+    {
+      "N": 77,
+      "classes_enumerated_only_in_checker": 8,
+      "level": 9,
+      "root_depth": 10,
+      "factor": 7
+    },
+    {
+      "N": 105,
+      "classes_enumerated_only_in_checker": 8,
+      "level": 9,
+      "root_depth": 10,
+      "factor": 3
+    },
+    {
+      "N": 161,
+      "classes_enumerated_only_in_checker": 16,
+      "level": 10,
+      "root_depth": 11,
+      "factor": 7
+    }
+  ],
+  "source_sha256": {
+    "tools/one_extra_root_generators.py": "5a474cbb76f13a87767e206a034fb432dd34194683177a9e8d90132c58b69731",
+    "tools/check_one_extra_root_generators.py": "e268151cc6d82568ec2210b770bce206607df14cb9d4768ecff383388391d5ee",
+    "formal/OneExtraRoot.lean": "cef966a2dcd74e1ed4c4c7f1466f857dac3d0f3be4026a6a60be9a0b46d11e48",
+    "tools/high_root_projection.py": "4f850abc0899362eada79f8f498494bf1980b6268c74f897621f2c852ab6b591",
+    "tools/early_stop_class_factoring.py": "c89a66b2ba9b1e8d8770ceca41bad9d1fbefd2a60070c78b685ef401c3a180bc"
+  }
+}
