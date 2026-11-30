@@ -3401,6 +3401,12 @@ verify-high-root-projection:
 
 verify-arithmetic: verify-high-root-projection
 
+.PHONY: verify-one-extra-root-generators
+verify-one-extra-root-generators:
+	python3 tools/check_one_extra_root_generators.py
+
+verify-arithmetic: verify-one-extra-root-generators
+
 .PHONY: verify-charge-creation-square
 verify-charge-creation-square:
 	python3 tools/check_charge_creation_square.py

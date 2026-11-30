@@ -82,6 +82,14 @@ work retain credit even when they do not advance the selected exponent.
   supplies the weighted principal-word norm gap and injective-ball lemma
   used by the later event-separation and word-boundary deductions.
 
+- **Sasha Kolpakov, with substantial OpenAI Codex assistance:** the
+  [one-extra-level root generation theorem](research/one-extra-root-generation.md),
+  its bounded-exponent [Lean proof](formal/OneExtraRoot.lean), certificate
+  reader and exact controls. The theorem weakens the sufficient positive
+  class-root contract while retaining the predecessor high-root,
+  prime-form generation and early-stop credits. It supplies no arithmetic
+  root engine or stronger complete deterministic factoring bound.
+
 The [research index](research/INDEX.md), individual PRs, and
 [review ledger](docs/REVIEW_LEDGER.md) retain the provenance and status of
 specific contributions. Archived PRs remain citable at their exact heads;
