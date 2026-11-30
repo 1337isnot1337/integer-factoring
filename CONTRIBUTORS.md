@@ -84,7 +84,7 @@ work retain credit even when they do not advance the selected exponent.
 
 - **Sasha Kolpakov, with substantial OpenAI Codex assistance:** the
   [one-extra-level root generation theorem](research/one-extra-root-generation.md),
-  its bounded-exponent [Lean proof](formal/OneExtraRoot.lean), certificate
+  its finite and bounded-exponent [Lean proofs](formal/OneExtraRoot.lean), certificate
   reader and exact controls. The theorem weakens the sufficient positive
   class-root contract while retaining the predecessor high-root,
   prime-form generation and early-stop credits. It supplies no arithmetic
