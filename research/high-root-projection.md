@@ -124,6 +124,13 @@ The [complete all-input transfer](deep-class-root-projection.md) gives the
 precise engine promise and polynomial overhead using the existing
 generation import and early-stop factor extraction.
 
+For that full ambient factoring application, the later
+[one-extra-level theorem](one-extra-root-generation.md) weakens the
+sufficient query depth from `2b` to `b+1`. It only needs to generate the
+two-part, rather than recover each exact projection, and requires the
+input images to span the ambient group modulo squares. It does not
+weaken this note's arbitrary-subgroup exact-projection contract.
+
 ## Relation to odd-order certificates
 
 For `B>=b`, the image of the power map `x -> x^(2^B)` is exactly the

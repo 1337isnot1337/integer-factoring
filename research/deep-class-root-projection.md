@@ -23,6 +23,11 @@ the score remains **1/2**. This conditional reduction needs no smooth-set
 density, bounded smooth words or relation
 matrix. It retains the existing external analytic premise for generation.
 
+The later [one-extra-level generation theorem](one-extra-root-generation.md)
+weakens the sufficient engine depth from `2L` to `L+1`: exact projections
+are unnecessary for early-stop extraction. Section 1 retains the original
+exact-projection theorem; Section 2 uses the weaker sufficient contract.
+
 ## 1. An exact projection from any sufficiently deep root
 
 Let G be a finite abelian group with `|G|<=2^L`. For any g in G, form
@@ -67,6 +72,18 @@ short. The powers are evaluated without expanding their values.
 
 ## 2. The arithmetic engine contract and all-input transfer
 
+The [generation theorem](one-extra-root-generation.md#1-generation-theorem)
+shows that any roots satisfying
+
+```math
+z_i^{2^{L+1}}=g_i^{2^L}                               \tag{4}
+```
+
+give generators `w_i=g_i/z_i^2` of the entire two-part, provided the g_i
+span the ambient group modulo squares. They need not be the individual
+exact projections from (3). A bound on the two-part's exponent suffices
+to guarantee positivity of all these queries.
+
 For odd input N, let `Delta=-4N` and `L=bits(4N)`. The existing elementary
 reduced-form count gives `|Cl(Delta)|<=4N<2^L`. Canonical reduced forms
 have O(b)-bit coefficients and deterministic polynomial-bit-cost
@@ -80,13 +97,13 @@ No factorization of N, the conductor or the class number is computed.
 
 The required engine receives Delta, L and an acquired generator g_i,
 with `h_i=g_i^(2^L)` computed explicitly as a reduced form. It must return
-a reduced form z_i of the same discriminant satisfying (2). Its uniform
+a reduced form z_i of the same discriminant satisfying (4). Its uniform
 bit cost on these inputs, including output acquisition, is at most F(b).
 Every query is positive by Section 1. Neither negative instances nor
 roots of arbitrary mixed-order classes are requested. The known shallower
 preimage g_i is available; it is not itself the required deeper root.
 
-Verify every output by composition, form w_i by (3), then apply the
+Verify every output by composition, form `w_i=g_i/z_i^2`, then apply the
 two-group phase of [early-stop factor extraction](early-stop-class-factoring.md#3-early-stop-insertion-with-one-cyclic-generator).
 That phase needs generators of the full two-part, which the w_i supply;
 it does not require them to generate the discarded odd part. The explicit
@@ -126,7 +143,7 @@ already constructs every rational conic point without factoring Delta.
 Its [denominator audit](conic-denominator-descent.md) tracks the original
 root class and its possible unhelpful twist unless a displayed gcd already
 factors N. Those results on unrestricted conic solubility and the known
-shallower root do not supply the deeper class root in (2).
+shallower root do not supply the deeper class root in (4).
 No new search or larger collision-frontier experiment is inferred here.
 
 The higher-dimensional action identity in
@@ -134,7 +151,7 @@ The higher-dimensional action identity in
 starts with ideals b,c already in a supplied class a. Its known
 composition uses the principal product `c conjugate(b)` to evaluate a's
 oriented action. It does not output a class whose large two-power is a.
-Thus this identity does not fill (2). This is an input/output distinction,
+Thus this identity does not fill (4). This is an input/output distinction,
 not an obstruction to other orientation-preserving constructions; no
 implementation or norm-solver performance is imported here.
 
@@ -160,6 +177,9 @@ of that worker's predecessor high-root lemma and the PEGASIS source.
 This ordinary deduction specializes the contributed high-root formula
 and retains the predecessor credit for generation, group arithmetic and
 early-stop extraction. It was developed by Sol worker 2 with substantial
-OpenAI Codex assistance. No new Lean, external-proof rebuild or independent
-review of the entire mathematical chain is claimed. The next required step is an arithmetic
+OpenAI Codex assistance. The original deduction supplied no Lean or
+external-proof rebuild. The later [one-extra-level theorem](one-extra-root-generation.md)
+has its own group-theoretic Lean proof and focused controls; neither
+establishes independent review of the entire mathematical chain.
+The next required step is an arithmetic
 root-acquisition mechanism with the exact promise and costs above.
